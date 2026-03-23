@@ -17,6 +17,6 @@
 
 ### 1. 下载脚本
 ```bash
-git clone https://github.com/你的用户名/linux-incident-response.git
+git clone https://github.com/Doux-x/linux-incident-response.git
 cd linux-incident-response
 chmod +x *.sh
